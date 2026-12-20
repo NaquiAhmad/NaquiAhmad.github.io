@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Naqui Ahmad · Portfolio</title>
+<meta name="description" content="Portfolio of Md Naqui Ahmad: skills, experience and projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand"><span class="logo" id="logo">N</span><span id="brandName">Md Naqui Ahmad</span></a>
+  <nav class="links" id="links">
+    <a href="#snapshot">Snapshot</a>
+    <a href="#ask">Ask</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="theme" aria-label="Toggle theme">◐</button>
+    <a href="#contact" class="btn primary sm">Get in touch</a>
+    <button class="icon-btn burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero"></section>
+  <div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+  <section id="snapshot" class="section">
+    <div class="sec-head reveal"><div><p class="eyebrow">Snapshot</p><h3 class="title">The short version</h3></div>
+      <p class="sub">Everything a recruiter or founder usually asks in the first call, in one place.</p></div>
+    <div class="stats" id="stats"></div>
+    <div class="snap">
+      <div class="facts glass reveal" id="facts"></div>
+      <aside class="looking glass reveal" id="looking"></aside>
+    </div>
+    <div class="logos reveal" id="logos"></div>
+  </section>
+
+  <section id="ask" class="section">
+    <div class="sec-head reveal"><div><p class="eyebrow">Ask</p><h3 class="title">Ask about me</h3></div>
+      <p class="sub">The questions recruiters and founders ask most. Pick one and the answer types itself out.</p></div>
+    <div class="ask">
+      <div class="qlist reveal" id="qlist"></div>
+      <div class="chatbox glass reveal">
+        <div class="chat-head">
+          <span class="mini-avatar" id="miniAvatar"></span>
+          <div><b id="chatTitle"></b><small>Pre-written answers, typed out like a chat</small></div>
+          <span class="online"><i class="dot"></i> online</span>
+        </div>
+        <div class="chat-log" id="log" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="sec-head reveal"><div><p class="eyebrow">Skills</p><h3 class="title">Skills, mapped</h3></div>
+      <p class="sub">Five areas I work across. Pick one to see the tools, how deep I go with each, and the projects where I used them.</p></div>
+    <div class="tabs reveal" id="tabs" role="tablist"></div>
+    <div class="explorer">
+      <div class="graph glass reveal"><svg id="graph" viewBox="0 0 420 340" role="img" aria-label="Skill map"></svg></div>
+      <div class="skillcard glass reveal" id="skillcard"></div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="sec-head reveal"><div><p class="eyebrow">Experience</p><h3 class="title">Where I've worked</h3></div>
+      <p class="sub" id="expSub">Roles and learning so far, newest first.</p></div>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="sec-head reveal"><div><p class="eyebrow">Work</p><h3 class="title">Projects</h3></div>
+      <p class="sub" id="workSub">Open any project for the problem, what I built and the stack.</p></div>
+    <div class="filter reveal"><span>Filter by type</span><div id="filters"></div></div>
+    <div class="work" id="work-grid"></div>
+    <div class="quote-row">
+      <blockquote class="quote reveal" id="quote"></blockquote>
+      <div class="awards" id="awards"></div>
+    </div>
+  </section>
+
+  <section id="process" class="section">
+    <div class="sec-head reveal"><div><p class="eyebrow">Process</p><h3 class="title">How I deliver</h3></div>
+      <p class="sub">A simple loop that keeps projects predictable and calm.</p></div>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="contact-wrap">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Contact</p>
+        <h3 class="title">Let's work together.</h3>
+        <p class="sub">Have an idea or an opportunity? Send a message and I'll reply soon.</p>
+        <div class="cta" id="contactLinks"></div>
+      </div>
+      <form class="form glass reveal" id="form">
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Your email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Message<textarea name="msg" rows="5" required></textarea></label>
+        <button class="btn primary" type="submit">Send message</button>
+        <small class="hint">Opens your email app with the message filled in.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">© <span id="year"></span> <span id="footName"></span> · Built with care</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="icon-btn close" id="mClose" aria-label="Close">✕</button>
+    <div id="mBody"></div>
+  </div>
+</div>
+<div class="demo-bar" id="demoBar" hidden>Demo content. Edit <code>data.js</code> with your details, then set <code>demo: false</code>. <button id="demoX" aria-label="Dismiss">✕</button></div>
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
