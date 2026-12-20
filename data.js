@@ -9,7 +9,7 @@ window.PORTFOLIO = {
   short: "Naqui",
   initials: "MNA",
   photo: "photo.jpg",
-  email: "naquiahmad03@gmail.com",
+  email: "naquiahmad173@gmail.com",
   links: {
     github: "https://github.com/NaquiAhmad",
     linkedin: "https://www.linkedin.com/in/md-naqui-ahmad-50ba25a3/",
